@@ -378,5 +378,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-11-29",
+    "day": 43,
+    "format": "before_after",
+    "headline": "Before / After: Code update. Two environments.",
+    "topic": "Staging vs production environments",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
