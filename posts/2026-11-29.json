@@ -1,0 +1,29 @@
+{
+  "headline_top": "Code update.",
+  "headline_bottom": "Two environments.",
+  "before": [
+    "Push new code directly to live site",
+    "Hope nothing breaks for users",
+    "Database error takes down checkout",
+    "Panic fixes applied in production"
+  ],
+  "after": [
+    "Push code to staging server first",
+    "Run full tests in safe sandbox",
+    "Catch broken queries before launch",
+    "Deploy cleanly to live production"
+  ],
+  "question": "Do you test updates on a live site or staging?",
+  "instagram_caption": "Daily Tech Talk #43: Before / After\n\nCode update.\nTwo very different environments.\n\nPushing untested code straight to your live users is a gamble your business doesn't need to take. A proper staging setup gives you a safe sandbox to catch bugs before anyone notices.\n\nDo you test updates on a live site or staging? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #WebDevelopment #DevOps #Cloud #SoftwareEngineering #SmallBusiness #TechTips",
+  "linkedin_post": "Pushing new code directly to your live website is an avoidable risk.\n\nWhen a team tests updates straight on the production server, a single bad database query or missing variable takes down the entire customer experience.\n\nWith a staging environment, the workflow looks different:\n→ New features deploy to a hidden test server first.\n→ Automated tests and team members verify everything works.\n→ The clean code is moved to production with zero downtime.\n\nSeparate your environments and protect your uptime.\n\nDo you test updates on a live site or staging?\n\n#WebDevelopment #DevOps #SoftwareEngineering #Operations",
+  "facebook_caption": "Daily Tech Talk #43: Before / After\n\nPushing untested code straight to your live website is a gamble. A proper staging server lets you catch bugs safely.\n\nBefore: Push straight to live and fix errors on the fly.\nAfter: Test safely in staging, then deploy with confidence.\n\nDo you test updates on a live site or staging? 👇\n\n#WebDevelopment #DevOps #Cloud #Zephanto",
+  "x_post": "Pushing untested code straight to your live website is a gamble. Test in a staging environment first to catch bugs safely before deployment.\n\nDo you test on a live site or staging? 👇\n\n#WebDevelopment #DevOps",
+  "day": 43,
+  "format": "before_after",
+  "date": "2026-11-29",
+  "topic": "Staging vs production environments",
+  "image": "images/2026-11-29.jpg",
+  "image_x": "images/2026-11-29-x.jpg",
+  "posted": {},
+  "headline": "Before / After: Code update. Two environments."
+}
