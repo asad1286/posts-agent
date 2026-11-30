@@ -391,5 +391,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-11-30",
+    "day": 44,
+    "format": "quote",
+    "headline": "Quote: Every unnecessary form field is just another reason to leave.",
+    "topic": "Form design that gets more submissions",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
