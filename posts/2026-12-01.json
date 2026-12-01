@@ -1,0 +1,17 @@
+{
+  "myth": "Automating weekly reports takes complex coding.",
+  "fact": "Most weekly reports can be compiled automatically by connecting your database and spreadsheet tools with Zapier or n8n.",
+  "question": "How long does your weekly report take?",
+  "instagram_caption": "Daily Tech Talk #45: Myth vs Fact\n\nMyth: Automating weekly reports takes complex coding. ❌\nFact: Most weekly reports can be compiled automatically by connecting your database and spreadsheet tools with Zapier or n8n. ✅\n\nPulling numbers manually every Friday afternoon is a waste of skilled team hours. Setting up a scheduled routine takes away the copy-paste busywork.\n\nFree 30-minute CRM & automation audit, link in bio.\n\nHow long does your weekly report take? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #Automation #Zapier #n8n #Productivity #SmallBusiness #Workflows",
+  "linkedin_post": "\"We need a custom developer to automate our weekly reports.\"\n\nIt is a common assumption, but usually incorrect.\n\nMost weekly reports rely on data that already lives in standard tools: your CRM, project management boards, and financial software. You do not need custom code to pull them together.\n\nYou just need a scheduled workflow that:\n→ fetches the key metrics every Friday at midnight,\n→ formats the numbers into a clean layout, and\n→ drops the final draft straight into your team chat.\n\nNo manual copy-pasting. No missing data.\n\nHow long does your team spend building reports each week?\n\n#Automation #Operations #Productivity #Workflow",
+  "facebook_caption": "Daily Tech Talk #45: Myth vs Fact\n\nMyth: Automating weekly reports takes complex coding. ❌\nFact: Most weekly reports can be compiled automatically by connecting your database and spreadsheet tools with Zapier or n8n. ✅\n\nHow long does your weekly report take? 👇\n\n#Automation #Workflows #Productivity #Zephanto",
+  "x_post": "Myth: automating weekly reports takes complex coding.\n\nFact: most reports can be compiled automatically by connecting your database and tools with Zapier or n8n.\n\nHow long does your weekly report take?\n\n#Automation #Productivity",
+  "day": 45,
+  "format": "myth_fact",
+  "date": "2026-12-01",
+  "topic": "Automating the weekly report",
+  "image": "images/2026-12-01.jpg",
+  "image_x": "images/2026-12-01-x.jpg",
+  "posted": {},
+  "headline": "Myth vs Fact: Automating weekly reports takes complex coding."
+}
