@@ -417,5 +417,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-03",
+    "day": 46,
+    "format": "before_after",
+    "headline": "Before / After: Agency pipelines. Two ways to run your client stages.",
+    "topic": "GoHighLevel pipelines for agencies",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
