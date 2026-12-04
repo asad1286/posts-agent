@@ -430,5 +430,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-04",
+    "day": 47,
+    "format": "quote",
+    "headline": "Quote: Offboarding staff manually on their last day is a security risk waiting to happen.",
+    "topic": "Offboarding staff from every tool on their last day",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
