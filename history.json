@@ -443,5 +443,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-05",
+    "day": 48,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: AI voice agents sound robotic and frustrate callers.",
+    "topic": "AI voice agents for after-hours calls",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
