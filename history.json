@@ -456,5 +456,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-06",
+    "day": 49,
+    "format": "before_after",
+    "headline": "Before / After: Writing a brief. Two ways to start a build.",
+    "topic": "Writing a clear brief before hiring developers",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
