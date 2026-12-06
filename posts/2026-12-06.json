@@ -1,0 +1,29 @@
+{
+  "headline_top": "Writing a brief.",
+  "headline_bottom": "Two ways to start a build.",
+  "before": [
+    "1. \"We need an app like Uber.\"",
+    "2. No user flows or wireframes",
+    "3. Scope changes every week",
+    "4. Surprises on launch day"
+  ],
+  "after": [
+    "1. Define the core user problem",
+    "2. Map out key screens first",
+    "3. List what is out of scope",
+    "4. Clear budget and timeline"
+  ],
+  "question": "How detailed is your usual developer brief?",
+  "instagram_caption": "Daily Tech Talk #49: Before / After\n\nHiring developers without a clear brief.\nVersus handing over a structured spec.\n\nA vague idea leads to endless back-and-forth and missed budgets. A solid brief gets you accurate estimates and software that actually fits your workflow.\n\nHow detailed is your usual developer brief? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #SoftwareDevelopment #TechConsulting #Founders #ProductManagement #WebDev #BusinessOperations",
+  "linkedin_post": "\"We need an app like X, but for our industry.\"\n\nThat is usually how software projects start. And it is usually why they run over budget.\n\nHanding vague ideas to developers leaves too much room for interpretation. When neither side agrees on the details, estimates turn into guesses.\n\nTwo ways to start a build:\n\nBefore: A verbal chat and a rough sentence. Every week brings a new feature request. Costs climb.\n\nAfter: A clear brief with core user flows, prioritized features, and defined out-of-scope items. Developers give accurate estimates, and builds stay on track.\n\nClear expectations beat clever coding every time.\n\nHow detailed is your usual developer brief?\n\n#SoftwareDevelopment #ProductManagement #Founders #TechConsulting",
+  "facebook_caption": "Daily Tech Talk #49: Before / After\n\nHiring developers with a vague idea.\nVersus starting with a clear, structured brief.\n\nA good brief saves weeks of wasted time and keeps your budget intact.\n\nHow detailed is your usual developer brief? 👇\n\n#SoftwareDevelopment #Founders #TechConsulting #Zephanto",
+  "x_post": "Starting a dev project with a vague idea vs. a clear brief.\n\nVague ideas lead to endless scope creep. Structured briefs keep your budget intact and build on time.\n\nHow detailed is your usual brief? 👇\n\n#Software #Founders",
+  "day": 49,
+  "format": "before_after",
+  "date": "2026-12-06",
+  "topic": "Writing a clear brief before hiring developers",
+  "image": "images/2026-12-06.jpg",
+  "image_x": "images/2026-12-06-x.jpg",
+  "posted": {},
+  "headline": "Before / After: Writing a brief. Two ways to start a build."
+}
