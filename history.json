@@ -469,5 +469,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-07",
+    "day": 50,
+    "format": "quote",
+    "headline": "Quote: Connecting Stripe to your CRM turns payment data into instant action.",
+    "topic": "Connecting payments (Stripe) to the CRM",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
