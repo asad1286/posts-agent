@@ -1,0 +1,17 @@
+{
+  "myth": "Myth: Good email copy is enough to land in the inbox.",
+  "fact": "Fact: Without SPF, DKIM, and DMARC set up, major inbox providers flag your domain and drop your emails into spam.",
+  "question": "Have you checked your DMARC record recently?",
+  "instagram_caption": "Daily Tech Talk #51: Myth vs Fact\n\nMyth: Good email copy is enough to land in the inbox. ❌\nFact: Without SPF, DKIM, and DMARC set up, major inbox providers flag your domain and drop your emails into spam. ✅\n\nInbox providers like Gmail and Yahoo require proper DNS records to verify your identity. If your authentication is missing or misconfigured, even your essential business emails will get blocked.\n\nHave you checked your DMARC record recently? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #MythVsFact #EmailMarketing #Deliverability #DMARC #TechOps #CRM #B2BTech #ITSecurity",
+  "linkedin_post": "Writing great sales emails won't matter if your domain authentication is misconfigured.\n\nWe often see growing businesses struggle with falling open rates and assume it's a messaging problem. When we audit their technical setup, the root cause is almost always missing DNS records.\n\nIf you send marketing campaigns, CRM sequences, or transaction alerts without SPF, DKIM, and DMARC properly configured:\n\n→ Inbox providers flag your messages as potential spoofing\n→ Domain reputation suffers permanently across all senders\n→ Critical customer emails end up straight in spam\n\nSetting up these three authentication TXT records in your DNS takes less than an hour, but it protects every single email your business sends.\n\nHave you checked your DMARC record recently?\n\n#EmailDeliverability #TechOps #ITSecurity #B2BTech",
+  "facebook_caption": "Daily Tech Talk #51: Myth vs Fact\n\nMyth: Good email copy is enough to land in the inbox. ❌\nFact: Without SPF, DKIM, and DMARC set up, inbox providers will flag your domain and send emails straight to spam. ✅\n\nProper DNS authentication proves to receiving servers that your messages actually come from you.\n\nHave you checked your DMARC record recently? 👇\n\n#EmailDeliverability #DMARC #TechOps #EmailMarketing #Zephanto",
+  "x_post": "Myth: Good email copy guarantees inbox delivery.\n\nFact: Without SPF, DKIM, and DMARC, mail servers flag your domain and route your emails to spam.\n\nHave you checked your DMARC record recently?\n\n#EmailDeliverability #TechOps",
+  "day": 51,
+  "format": "myth_fact",
+  "date": "2026-12-08",
+  "topic": "Email deliverability: SPF, DKIM and DMARC",
+  "image": "images/2026-12-08.jpg",
+  "image_x": "images/2026-12-08-x.jpg",
+  "posted": {},
+  "headline": "Myth vs Fact: Myth: Good email copy is enough to land in the inbox."
+}
