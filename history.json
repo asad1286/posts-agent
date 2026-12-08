@@ -482,5 +482,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-08",
+    "day": 51,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: Myth: Good email copy is enough to land in the inbox.",
+    "topic": "Email deliverability: SPF, DKIM and DMARC",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
