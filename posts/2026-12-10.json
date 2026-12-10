@@ -1,0 +1,17 @@
+{
+  "lead": "If a customer tells you your app is down,",
+  "punch": "your monitoring failed before your server did.",
+  "question": "How does your team track uptime?",
+  "instagram_caption": "Daily Tech Talk #53 🔔\n\nIf a customer tells you your app is down, your monitoring failed before your server did.\n\nDowntime happens to every business eventually. But discovering it through a frustrated support email or a lost sale costs both revenue and trust.\n\nAutomated uptime pings and instant Slack or SMS alerts take minutes to configure and let you patch issues before your users notice.\n\nHow does your team track uptime? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #DevOps #CloudComputing #WebDevelopment #SoftwareEngineering #TechTips #SmallBusiness #Uptime",
+  "linkedin_post": "If a customer has to tell you that your web app or checkout page is down, your monitoring setup failed before your server did.\n\nEvery platform faces hiccups: expired SSL certificates, third-party API outages, database connection spikes, or quiet background worker crashes. The difference between a minor incident and a public relations mess comes down to who spots it first.\n\nYou do not need a complex enterprise monitoring suite to stay ahead. A simple synthetic check pinging critical routes every sixty seconds, paired with instant alerts to a dedicated Slack channel or SMS, changes everything.\n\nWhen your team gets alerted immediately, you can investigate, fix the bug, or deploy a maintenance notice before your inbox fills up with complaints.\n\nProactive alerting protects your brand reputation and keeps revenue flowing when things go sideways.\n\nHow does your team track uptime?\n\n#DevOps #CloudInfrastructure #WebDevelopment #SoftwareEngineering",
+  "facebook_caption": "Daily Tech Talk #53\n\nIf a customer tells you your app is down, your monitoring failed before your server did.\n\nDowntime is frustrating, but finding out from paying users hurts your reputation even more. Basic automated alerts to Slack or SMS ensure you fix issues before anyone notices.\n\nHow does your team track uptime? 👇\n\n#DevOps #WebDevelopment #Uptime #Cloud #Zephanto",
+  "x_post": "If a customer tells you your app is down, your monitoring failed before your server did.\n\nAutomated uptime checks and instant alerts give your team time to fix issues before users notice.\n\nHow does your team track uptime?\n\n#DevOps #WebDev",
+  "day": 53,
+  "format": "quote",
+  "date": "2026-12-10",
+  "topic": "Monitoring and alerts so you hear about downtime first",
+  "image": "images/2026-12-10.jpg",
+  "image_x": "images/2026-12-10-x.jpg",
+  "posted": {},
+  "headline": "Quote: If a customer tells you your app is down, your monitoring failed before your server did."
+}
