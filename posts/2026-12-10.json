@@ -12,6 +12,10 @@
   "topic": "Monitoring and alerts so you hear about downtime first",
   "image": "images/2026-12-10.jpg",
   "image_x": "images/2026-12-10-x.jpg",
-  "posted": {},
+  "posted": {
+    "instagram": "17997342407850707",
+    "linkedin": "make",
+    "facebook": "1119335831273034_122134781433398666"
+  },
   "headline": "Quote: If a customer tells you your app is down, your monitoring failed before your server did."
 }

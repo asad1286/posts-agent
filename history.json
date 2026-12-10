@@ -508,5 +508,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-10",
+    "day": 53,
+    "format": "quote",
+    "headline": "Quote: If a customer tells you your app is down, your monitoring failed before your server did.",
+    "topic": "Monitoring and alerts so you hear about downtime first",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
