@@ -521,5 +521,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-11",
+    "day": 54,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: Replacing shared spreadsheets requires months of coding.",
+    "topic": "Internal dashboards that replace shared spreadsheets",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
