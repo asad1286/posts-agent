@@ -534,5 +534,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-12",
+    "day": 55,
+    "format": "before_after",
+    "headline": "Before / After: Job finished. Two ways to ask for reviews.",
+    "topic": "Automatic review requests after a finished job",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
