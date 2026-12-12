@@ -1,0 +1,29 @@
+{
+  "headline_top": "Job finished.",
+  "headline_bottom": "Two ways to ask for reviews.",
+  "before": [
+    "Job marked complete in CRM",
+    "Team plans to send review link later",
+    "Days pass, momentum fades away",
+    "Zero reviews, or awkward late asks"
+  ],
+  "after": [
+    "Status changed to Completed",
+    "Webhook triggers review request",
+    "Client gets clean link via SMS or email",
+    "Fresh feedback lands consistently"
+  ],
+  "question": "Do you ask for reviews automatically?",
+  "instagram_caption": "Daily Tech Talk #55: Before & After\n\nJob finished. Two ways to ask for reviews.\n\nThe best time to ask for a review is right when customer satisfaction is highest—moments after the work is done.\nWhen teams rely on someone remembering to manually paste a Google link, half the requests never go out.\nTriggering a polite, personalized SMS or email the instant a project closes turns happy clients into steady social proof without extra work.\n\nDo you ask for reviews automatically? Tell us in the comments 👇\n\nFree 30-minute CRM & automation audit, link in bio.\n#Zephanto #DailyTechTalk #CustomerReviews #WorkflowAutomation #CRM #GoHighLevel #Zapier #Operations #SmallBusinessTech",
+  "linkedin_post": "The easiest way to get consistent 5-star reviews isn't a complex referral program. It is simply asking at the exact moment the client is happiest.\n\nToo often, this relies on human memory:\n1. A project wraps up or a technician finishes on site.\n2. Someone notes down to send the review link later.\n3. A week slips by, the client is busy with something else, and the ask feels awkward or gets skipped entirely.\n\nWhen you automate this in your CRM, the entire dynamic changes.\n\nThe second an order or project stage moves to Completed, a workflow triggers a friendly email or SMS with a direct review link. No extra staff hours, no forgotten messages, and reviews start rolling in while the great experience is still fresh in their mind.\n\nAutomation here isn't impersonal—it's just reliable.\n\nDo you ask for reviews automatically?\n\n#CustomerReviews #WorkflowAutomation #CRM #Operations",
+  "facebook_caption": "Daily Tech Talk #55: Before & After\n\nJob finished. Two ways to collect reviews.\n\nWaiting days to manually send a review link means lost momentum and fewer ratings.\nWhen your CRM automatically sends a direct link the moment a job is marked done, happy clients leave feedback while the win is still top of mind.\n\nDo you ask for reviews automatically? 👇\n\n#CustomerReviews #Automation #CRM #SmallBusiness #Zephanto",
+  "x_post": "The best time to ask for a review is right when the job is done.\n\nAutomating the request the moment a project status hits Completed beats relying on memory every single time.\n\nDo you ask for reviews automatically? 👇\n\n#Automation #CRM",
+  "day": 55,
+  "format": "before_after",
+  "date": "2026-12-12",
+  "topic": "Automatic review requests after a finished job",
+  "image": "images/2026-12-12.jpg",
+  "image_x": "images/2026-12-12-x.jpg",
+  "posted": {},
+  "headline": "Before / After: Job finished. Two ways to ask for reviews."
+}
