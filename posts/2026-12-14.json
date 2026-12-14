@@ -1,0 +1,17 @@
+{
+  "myth": "An MVP needs full settings, exports, and self-service.",
+  "fact": "Cut everything that isn't the core problem. Handle user invites, billing, and exports manually until traction proves demand.",
+  "question": "What feature did you cut to launch faster?",
+  "instagram_caption": "Daily Tech Talk #57: Myth vs Fact\n\nMyth: An MVP needs full settings, exports, and self-service. ❌\nFact: Cut everything that isn't the core problem. Handle user invites, billing, and exports manually until traction proves demand. ✅\n\nThe fastest way to delay a software launch is building secondary flows like custom notification settings and multi-tier user roles before anyone is active. If a human can handle a task behind the scenes for your first twenty users, leave it out of version one.\n\nWhat feature did you cut to launch faster? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #MythVsFact #SoftwareDevelopment #MVP #ProductManagement #AppDevelopment #StartupTips #TechStrategy",
+  "linkedin_post": "The biggest budget killer in custom software is building secondary plumbing before validating the core product.\n\nFounders often spend weeks scoping self-service profile settings, automated Stripe billing portals, CSV export engines, and fine-grained team permissions. None of these prove whether people actually need the product.\n\nFor your MVP, you only need one thing: the core workflow that solves the user's primary pain point.\n\nEverything else can be handled manually in version one:\n- Onboard users yourself via a database entry or personal call.\n- Send invoices through simple payment links instead of building subscription logic.\n- Run a quick database query to email reports instead of designing export buttons.\n\nIf early customers complain that they cannot export a file or change their notification preferences, celebrate. It means they are actively using your product. Build the plumbing only after you have proven traction.\n\nWhat feature did you cut to launch faster?\n\n#SoftwareDevelopment #ProductManagement #MVP #TechStrategy",
+  "facebook_caption": "Daily Tech Talk #57: Myth vs Fact\n\nMyth: An MVP needs full settings, exports, and self-service. ❌\nFact: Cut everything that isn't the core problem. Handle user invites, billing, and exports manually until traction proves demand. ✅\n\nThe quickest way to delay your launch is building account settings and automated billing before anyone uses the tool. If you can handle a step manually for your first ten users, leave it out of version one.\n\nWhat feature did you cut to launch faster? 👇\n\n#SoftwareDevelopment #MVP #ProductManagement #AppDevelopment #Zephanto",
+  "x_post": "Myth: An MVP needs full settings, exports, and self-service.\n\nFact: Cut everything that isn't the core problem. Handle billing and invites manually until traction proves demand.\n\nWhat feature did you cut to launch faster? 👇\n\n#MVP #AppDevelopment",
+  "day": 57,
+  "format": "myth_fact",
+  "date": "2026-12-14",
+  "topic": "MVP scope: what to cut from version one",
+  "image": "images/2026-12-14.jpg",
+  "image_x": "images/2026-12-14-x.jpg",
+  "posted": {},
+  "headline": "Myth vs Fact: An MVP needs full settings, exports, and self-service."
+}
