@@ -560,5 +560,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-14",
+    "day": 57,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: An MVP needs full settings, exports, and self-service.",
+    "topic": "MVP scope: what to cut from version one",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
