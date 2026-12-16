@@ -1,0 +1,29 @@
+{
+  "headline_top": "New invoice.",
+  "headline_bottom": "Two ways to log the data.",
+  "before": [
+    "Open PDF invoice by hand",
+    "Type line items into Excel",
+    "Match vendor to accounting",
+    "Save file in shared folder"
+  ],
+  "after": [
+    "AI reads PDF automatically",
+    "Extracts totals and items",
+    "Verifies data against CRM",
+    "Updates records instantly"
+  ],
+  "question": "How many hours does your team spend reading invoices?",
+  "instagram_caption": "Daily Tech Talk #58: Before / After\n\nHandling incoming invoices and supplier bills manually takes hours of data entry every single week. AI extraction turns that chore into an instant background process.\n\nFree 30-minute CRM & automation audit, link in bio.\n\nHow many hours does your team spend reading invoices? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #AI #Automation #Workflows #Productivity #Invoicing #SmallBusiness #Operations #Tech",
+  "linkedin_post": "Processing supplier invoices by hand is one of those hidden time sinks that operations teams just accept as normal.\n\nHere is how that workflow changes when you introduce AI extraction.\n\nThe manual way:\n- Opening every PDF by hand\n- Typing line items into a spreadsheet\n- Checking vendor names against your books\n- Saving files in shared folders\n\nThe automated way:\n- AI reads the incoming PDF instantly\n- Extracts totals, taxes, and line items\n- Cross-checks the data against your system\n- Updates your accounting records without a click\n\nRemoving manual data entry frees your team up for work that actually requires human judgment. 🤖\n\nHow many hours does your team spend reading invoices?\n\n#Automation #AI #Operations #Productivity",
+  "facebook_caption": "Daily Tech Talk #58: Before / After\n\nHandling incoming invoices manually takes hours of data entry every week. AI extraction turns that chore into an instant background process.\n\nHow many hours does your team spend reading invoices? 👇\n\n#AI #Automation #Operations #Productivity #Zephanto",
+  "x_post": "Manually reading invoices and typing data into spreadsheets wastes hours every week. AI extraction reads totals, line items, and vendors instantly.\n\nHow many hours does your team spend on invoices? 👇\n\n#AI #Automation",
+  "day": 58,
+  "format": "before_after",
+  "date": "2026-12-16",
+  "topic": "AI extracting data from invoices and documents",
+  "image": "images/2026-12-16.jpg",
+  "image_x": "images/2026-12-16-x.jpg",
+  "posted": {},
+  "headline": "Before / After: New invoice. Two ways to log the data."
+}
