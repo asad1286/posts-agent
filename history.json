@@ -573,5 +573,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-16",
+    "day": 58,
+    "format": "before_after",
+    "headline": "Before / After: New invoice. Two ways to log the data.",
+    "topic": "AI extracting data from invoices and documents",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
