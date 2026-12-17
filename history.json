@@ -586,5 +586,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-17",
+    "day": 59,
+    "format": "quote",
+    "headline": "Quote: Polling is checking the mailbox constantly. A webhook is the mailman ringing your doorbell.",
+    "topic": "Webhooks explained simply",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
