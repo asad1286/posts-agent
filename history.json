@@ -599,5 +599,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-18",
+    "day": 60,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: Automated proposals feel impersonal and generic.",
+    "topic": "Automated quotes and proposals",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
