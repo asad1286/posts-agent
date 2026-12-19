@@ -1,0 +1,29 @@
+{
+  "headline_top": "Deploying code.",
+  "headline_bottom": "Two ways to ship updates.",
+  "before": [
+    "SSH into the server late at night",
+    "Pull new code and run manual scripts",
+    "Hit a missing package in production",
+    "Scramble to roll back while app is down"
+  ],
+  "after": [
+    "Merge pull request to main branch",
+    "Automated tests run and verify build",
+    "Pipeline deploys with zero downtime",
+    "Team gets instant alert in Slack"
+  ],
+  "question": "How often does your team ship updates?",
+  "instagram_caption": "Daily Tech Talk #61: Before / After\n\nManual deployment:\n- SSH into servers late at night\n- Run commands and hope nothing breaks\n\nAutomated CI/CD:\n- Merge code to main branch\n- Automated checks and smooth release 🚀\n\nYou don't need a dedicated DevOps team to set up automated deployments. A straightforward pipeline lets small teams ship improvements safely in minutes instead of dreading release days.\n\nHow often does your team ship updates? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #DevOps #CICD #SoftwareDevelopment #WebDevelopment #CloudComputing #TechTips #SmallBusiness",
+  "linkedin_post": "Shipping software shouldn't require nerves of steel.\n\nYet many small engineering teams still deploy the old-fashioned way: an engineer SSHs into the production server late at night, pulls the latest commit, runs database migrations manually, and prays nothing breaks.\n\nWhen an environment variable is missing or a configuration is off, production goes down, and everyone scrambles to roll back.\n\nSetting up a basic CI/CD pipeline changes everything:\n\n1. A developer merges approved code into the main branch.\n2. The pipeline automatically runs tests and builds the application.\n3. If tests pass, it deploys directly to your environment with zero downtime.\n4. If anything fails, the release halts before users ever notice.\n\nYou don't need a dedicated DevOps engineer to make this work. Tools like GitHub Actions or GitLab CI make setting up automated deployment accessible for even solo developers and small teams. It turns release day into an ordinary, calm five-minute event.\n\nHow often does your team ship updates?\n\n#DevOps #CICD #SoftwareDevelopment #TechLeadership",
+  "facebook_caption": "Daily Tech Talk #61\n\nManual deployment means late-night server logins, manual commands, and holding your breath every release.\n\nWith a simple CI/CD pipeline, merging your code automatically runs tests and deploys safely with zero downtime. Even a two-person dev team can ship with complete confidence.\n\nHow often does your team ship updates? 👇\n\n#DevOps #CICD #SoftwareEngineering #WebDevelopment #Zephanto",
+  "x_post": "Manual deploys mean late-night server logins and holding your breath.\n\nA simple CI/CD pipeline tests and deploys code the moment you merge. No downtime, no drama.\n\nHow often does your team ship updates?\n\n#DevOps #CICD",
+  "day": 61,
+  "format": "before_after",
+  "date": "2026-12-19",
+  "topic": "Automated deployments (CI/CD) for small teams",
+  "image": "images/2026-12-19.jpg",
+  "image_x": "images/2026-12-19-x.jpg",
+  "posted": {},
+  "headline": "Before / After: Deploying code. Two ways to ship updates."
+}
