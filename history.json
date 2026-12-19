@@ -612,5 +612,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-19",
+    "day": 61,
+    "format": "before_after",
+    "headline": "Before / After: Deploying code. Two ways to ship updates.",
+    "topic": "Automated deployments (CI/CD) for small teams",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
