@@ -1,0 +1,17 @@
+{
+  "myth": "A customer portal requires a massive custom app build.",
+  "fact": "You can spin up a secure, client-facing portal using your existing CRM or a lightweight web frontend.",
+  "question": "Still answering 'any update?' emails?",
+  "instagram_caption": "Daily Tech Talk #63: Myth vs Fact\n\nMyth: A customer portal requires a massive custom app build. ❌\nFact: You can spin up a secure, client-facing portal using your existing CRM or a lightweight web frontend. ✅\n\nStop wasting hours every week replying to manual status emails. Giving clients a central place to check their own project status, files, and invoices keeps everyone aligned without extra typing.\n\nStill answering 'any update?' emails? Tell us in the comments 👇\n\nFree 30-minute CRM & automation audit, link in bio.\n\n#Zephanto #DailyTechTalk #MythVsFact #ClientPortal #CustomerExperience #BusinessAutomation #CRM #WebDev #SmallBusiness #Operations",
+  "linkedin_post": "\"We need a custom mobile app just so clients stop asking for status updates.\"\n\nUsually, you don't. \n\nMost status update emails happen because the client cannot see what you see. Building a massive native application for that is rarely necessary.\n\nA simple, secure customer portal—built right on top of your existing CRM or via a clean web app—lets clients view their project stages, download invoices, and check documents whenever they want.\n\nSuddenly, \"any update?\" emails drop because the answer is always one click away for the client.\n\nAre your clients still emailing for updates?\n\n#ClientPortal #CustomerExperience #BusinessAutomation #Operations",
+  "facebook_caption": "Daily Tech Talk #63: Myth vs Fact\n\nMyth: A customer portal requires a massive custom app build. ❌\nFact: You can spin up a secure, client-facing portal using your existing CRM or a lightweight web frontend. ✅\n\nStop spending your day replying to manual status emails.\n\nStill answering 'any update?' emails? 👇\n\n#ClientPortal #CustomerExperience #Automation #Operations #Zephanto",
+  "x_post": "Myth: A customer portal requires a massive custom app build.\n\nFact: You can build a secure portal using your existing CRM or a lightweight web frontend.\n\nStill answering 'any update?' emails?\n\n#ClientPortal #Automation",
+  "day": 63,
+  "format": "myth_fact",
+  "date": "2026-12-21",
+  "topic": "A customer portal instead of 'any update?' emails",
+  "image": "images/2026-12-21.jpg",
+  "image_x": "images/2026-12-21-x.jpg",
+  "posted": {},
+  "headline": "Myth vs Fact: A customer portal requires a massive custom app build."
+}
