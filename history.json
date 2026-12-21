@@ -638,5 +638,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-21",
+    "day": 63,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: A customer portal requires a massive custom app build.",
+    "topic": "A customer portal instead of 'any update?' emails",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
