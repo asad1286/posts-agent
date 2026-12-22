@@ -1,0 +1,29 @@
+{
+  "headline_top": "Stock updates.",
+  "headline_bottom": "Two ways to sync your books.",
+  "before": [
+    "Item sells on store shelf or web",
+    "Manual spreadsheet export on Friday",
+    "Hand-typing numbers into accounting",
+    "Stock mismatches and overselling"
+  ],
+  "after": [
+    "Item sells on store shelf or web",
+    "Inventory auto-adjusts everywhere",
+    "Sales and COGS sync in real time",
+    "Zero overselling, accurate books"
+  ],
+  "question": "How do you sync stock and accounting?",
+  "instagram_caption": "Daily Tech Talk #64: Before / After\n\nSelling across multiple channels while keeping accounting accurate shouldn't require weekly spreadsheet marathons.\n\nWhen your shop and your books aren't connected, inventory counts drift, orders risk overselling, and month-end reconciliations turn into detective work.\n\nConnecting your commerce platform directly to your accounting software updates stock counts across channels and records cost of goods sold the second an order clears.\n\nHow do you sync stock and accounting? Tell us in the comments 👇\n\nFree 30-minute CRM & automation audit, link in bio.\n\n#Zephanto #DailyTechTalk #InventoryManagement #EcommerceAutomation #AccountingTech #WorkflowAutomation #Operations #SmallBusiness #Make #Zapier",
+  "linkedin_post": "Few things drain an operations team's week faster than reconciling inventory spreadsheets against accounting ledgers.\n\nWhen an order ships from your shop, stock drops immediately. But if your accounting software waits for a Friday export to catch up, your team is flying blind on margins and actual stock levels.\n\nThe manual approach means someone spends hours copying line items, adjusting cost of goods sold, and hunting down mysterious discrepancies at month-end.\n\nAn automated sync connects your store directly to your accounting platform via API or webhooks. Every completed order instantly creates the sales invoice, reduces finished inventory, and logs the real-time balance sheet adjustment.\n\nNo manual data entry. No selling items that were shipped out yesterday. Just reliable data in both systems.\n\nHow do you sync stock and accounting?",
+  "facebook_caption": "Daily Tech Talk #64\n\nManual inventory updates between your shop and accounting software invite stockouts, overselling, and messy reconciliation.\n\nAn automated integration syncs stock levels and records cost of goods sold in real time so your books always match reality.\n\nHow do you sync stock and accounting? 👇\n\n#Inventory #Automation #Operations #Ecommerce #Zephanto",
+  "x_post": "Manual spreadsheets between your shop and accounting lead to stockouts and overselling.\n\nAutomating the sync updates inventory and logs COGS the moment an order clears.\n\nHow do you sync stock and accounting? 👇\n\n#Inventory #Automation",
+  "day": 64,
+  "format": "before_after",
+  "date": "2026-12-22",
+  "topic": "Syncing inventory between the shop and accounting",
+  "image": "images/2026-12-22.jpg",
+  "image_x": "images/2026-12-22-x.jpg",
+  "posted": {},
+  "headline": "Before / After: Stock updates. Two ways to sync your books."
+}
