@@ -664,5 +664,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-23",
+    "day": 65,
+    "format": "quote",
+    "headline": "Quote: Sharing passwords in a team chat is an invitation to an avoidable breach.",
+    "topic": "Two-factor login and password managers for teams",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
