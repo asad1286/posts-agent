@@ -677,5 +677,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-24",
+    "day": 66,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: AI email tools mean bots send replies without review.",
+    "topic": "AI-drafted email replies with a human check",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
