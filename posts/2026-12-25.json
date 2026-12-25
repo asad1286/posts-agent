@@ -1,0 +1,29 @@
+{
+  "headline_top": "Aging software.",
+  "headline_bottom": "Two paths to modernize.",
+  "before": [
+    "Halt feature work for full rewrite",
+    "Discover missed legacy edge cases",
+    "Timeline slips by six months",
+    "High risk rollout with old bugs"
+  ],
+  "after": [
+    "Audit and isolate slow modules",
+    "Refactor high-impact code first",
+    "Deploy updates incrementally",
+    "System stays live and stable"
+  ],
+  "question": "Would you rewrite or refactor your core app?",
+  "instagram_caption": "Daily Tech Talk #67\nAging software. Two paths to modernize.\nFull rewrite vs. targeted refactor.\n\nScrapping a legacy system for a clean slate sounds tempting, but it freezes new features and hides years of built-in business logic. Refactoring piece by piece lets you update architecture, speed up performance, and deploy improvements without breaking daily operations.\n\nWould you rewrite or refactor your core app? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #SoftwareDevelopment #WebDevelopment #LegacyCode #DevOps #CodeRefactoring #TechConsulting #AppDevelopment",
+  "linkedin_post": "The urge to throw away old code and start fresh is strong. Every developer has felt it.\n\nA complete rewrite promises clean architecture and zero tech debt. But in practice, total rewrites usually stall product roadmaps for months. Worse, they throw away thousands of quiet edge cases that your team solved years ago.\n\nIncremental refactoring is rarely glamorous, but it wins almost every time:\n- Identify the single slowest component or module.\n- Add tests around its existing behavior.\n- Rebuild and ship that single slice while the rest runs normally.\n\nYou modernize the codebase, protect current revenue, and keep delivering value to users every sprint. Don't rebuild the entire house when you just need new plumbing.\n\nWould you rewrite or refactor your core app?\n\n#SoftwareEngineering #TechStrategy #DevOps #WebDevelopment",
+  "facebook_caption": "Daily Tech Talk #67\nAging software: rewrite from scratch or refactor?\n\nTotal rewrites sound clean, but they often pause feature work and risk breaking hidden business rules.\nRefactoring module by module keeps your app running, fixes bottlenecks early, and continuously delivers improvements without the big-bang launch risk.\n\nWould you rewrite or refactor your core app? 👇\n\n#SoftwareDevelopment #CodeRefactoring #TechStrategy #CustomSoftware #Zephanto",
+  "x_post": "Total rewrites freeze roadmaps and miss hidden edge cases.\n\nRefactoring piece by piece updates your system without breaking daily operations.\n\nRewrite or refactor your core app? 👇\n\n#SoftwareDev #TechStrategy",
+  "day": 67,
+  "format": "before_after",
+  "date": "2026-12-25",
+  "topic": "Rewrite or refactor old software",
+  "image": "images/2026-12-25.jpg",
+  "image_x": "images/2026-12-25-x.jpg",
+  "posted": {},
+  "headline": "Before / After: Aging software. Two paths to modernize."
+}
