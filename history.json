@@ -690,5 +690,18 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-25",
+    "day": 67,
+    "format": "before_after",
+    "headline": "Before / After: Aging software. Two paths to modernize.",
+    "topic": "Rewrite or refactor old software",
+    "posted": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
