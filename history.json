@@ -716,5 +716,17 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-27",
+    "day": 69,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: Automating a recruitment pipeline takes months.",
+    "topic": "Automating a recruitment pipeline",
+    "posted": [
+      "facebook",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
