@@ -1,0 +1,29 @@
+{
+  "headline_top": "Global reach.",
+  "headline_bottom": "Two ways to build for new markets.",
+  "before": [
+    "Duplicate site for each new language",
+    "Translate product pages manually in docs",
+    "Fix broken layouts across region folders",
+    "Miss updates when source page changes"
+  ],
+  "after": [
+    "Unified codebase with locale routing",
+    "Centralized translation management system",
+    "Automated sync for new content updates",
+    "Localized currency and checkout flow"
+  ],
+  "question": "How do you handle multiple languages on your site?",
+  "instagram_caption": "Daily Tech Talk #70: Before / After\n\nMultilingual sites. Two ways to expand.\n\nExpanding into new regions shouldn't mean multiplying your maintenance workload. Keeping everything in sync takes the right architecture from day one.\n\nHow do you handle multiple languages on your site? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #WebDevelopment #Localization #GlobalBusiness #WebApps #UIUX #Software",
+  "linkedin_post": "Expanding a website into new languages often turns into a maintenance trap.\n\nThe usual approach involves spinning up separate sites for every new region. Soon, your team is updating product descriptions, pricing, and blog posts four times over, leading to broken links and outdated translations.\n\nA better way is to build localization into the core architecture from the start. Use a unified codebase with clean locale routing and a centralized translation manager.\n\nWhen the source page updates, the keys sync automatically. Currency, date formats, and checkout flows adapt to the user's region without duplicating your entire infrastructure.\n\nBuild once, scale everywhere.\n\nHow do you handle multiple languages on your site?\n\n#WebDevelopment #Localization #SoftwareEngineering #GlobalBusiness",
+  "facebook_caption": "Daily Tech Talk #70: Before / After\n\nMultilingual sites. Two ways to expand.\n\nExpanding into new regions shouldn't mean multiplying your maintenance workload. Keep code clean and updates centralized.\n\nHow do you handle multiple languages on your site? 👇\n\n#WebDevelopment #Localization #GlobalBusiness #Zephanto",
+  "x_post": "Multilingual websites: duplicate regional sites vs unified codebase with centralized translation management.\n\nBuild once and sync updates automatically.\n\nHow do you handle multiple languages on your site?\n\n#WebDevelopment #Localization",
+  "day": 70,
+  "format": "before_after",
+  "date": "2026-12-28",
+  "topic": "Multilingual websites",
+  "image": "images/2026-12-28.jpg",
+  "image_x": "images/2026-12-28-x.jpg",
+  "posted": {},
+  "headline": "Before / After: Global reach. Two ways to build for new markets."
+}
