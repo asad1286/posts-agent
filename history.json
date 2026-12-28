@@ -728,5 +728,17 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-28",
+    "day": 70,
+    "format": "before_after",
+    "headline": "Before / After: Global reach. Two ways to build for new markets.",
+    "topic": "Multilingual websites",
+    "posted": [
+      "facebook",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
