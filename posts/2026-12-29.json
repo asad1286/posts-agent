@@ -1,0 +1,17 @@
+{
+  "lead": "A loud automation failure is an easy fix.",
+  "punch": "A silent failure costs you clients before you notice.",
+  "question": "How does your team track automation errors?",
+  "instagram_caption": "Daily Tech Talk #71 ⚙️\n\nA loud automation failure is an easy fix.\nA silent failure costs you clients before you notice.\n\nWhen an API token expires or a field changes, automations often fail quietly. Leads sit unrouted and tasks stall until someone notices weeks later. Setting up dedicated error-catch paths and instant alerts keeps your operations running reliably.\n\nHow does your team track automation errors? Tell us in the comments 👇\n\nFree 30-minute CRM & automation audit, link in bio.\n\n#Zephanto #DailyTechTalk #Automation #WorkflowAutomation #Zapier #MakeAutomation #n8n #BusinessOperations #DevOps",
+  "linkedin_post": "The most dangerous automation isn't the one that crashes loudly. It's the one that quietly stops working while everyone assumes everything is fine.\n\nAn API key expires, a form field changes, or an external service updates its payload. The workflow doesn't raise a visible alarm—it simply drops incoming leads or stalls mid-run. Teams often discover the break weeks later when pipelines run dry.\n\nWhenever you build workflows in Make, Zapier, or n8n, step one is happy-path logic. Step two—the step most teams miss—is handling errors deliberately.\n\nAt minimum, every mission-critical automation should include:\n- Error-handler pathways on key webhooks and API steps\n- Automated alerts to an internal Slack or Teams channel when a run fails\n- A fallback log or sheet to capture raw data so no record is lost permanently\n\nAutomations save time, but only if they are built to tell you the moment they break.\n\nHow does your team track automation errors?\n\n#Automation #BusinessOperations #ProcessOptimization #DevOps",
+  "facebook_caption": "Daily Tech Talk #71\n\nA loud automation failure is an easy fix. A silent failure costs you clients before you even notice.\n\nWhen an API token expires or a form field changes, workflows can stop processing records without alerting anyone. Building automated error notifications to your email or team chat ensures you catch the break in minutes, not months.\n\nHow does your team track automation errors? 👇\n\n#WorkflowAutomation #Zapier #Operations #TechTips #Zephanto",
+  "x_post": "A loud automation failure is an easy fix.\n\nA silent failure costs you clients before you even notice. Always add error-handling alerts to your critical workflows.\n\nHow does your team catch failed automations?\n\n#Automation #Operations",
+  "day": 71,
+  "format": "quote",
+  "date": "2026-12-29",
+  "topic": "Automations that fail silently, and how to catch errors",
+  "image": "images/2026-12-29.jpg",
+  "image_x": "images/2026-12-29-x.jpg",
+  "posted": {},
+  "headline": "Quote: A loud automation failure is an easy fix. A silent failure costs you clients before you notice."
+}
