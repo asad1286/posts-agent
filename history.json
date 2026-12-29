@@ -740,5 +740,17 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-29",
+    "day": 71,
+    "format": "quote",
+    "headline": "Quote: A loud automation failure is an easy fix. A silent failure costs you clients before you notice.",
+    "topic": "Automations that fail silently, and how to catch errors",
+    "posted": [
+      "facebook",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]

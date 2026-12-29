@@ -12,6 +12,9 @@
   "topic": "Automations that fail silently, and how to catch errors",
   "image": "images/2026-12-29.jpg",
   "image_x": "images/2026-12-29-x.jpg",
-  "posted": {},
+  "posted": {
+    "linkedin": "make",
+    "facebook": "1119335831273034_122137321533398666"
+  },
   "headline": "Quote: A loud automation failure is an easy fix. A silent failure costs you clients before you notice."
 }
