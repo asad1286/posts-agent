@@ -1,0 +1,17 @@
+{
+  "myth": "Design systems are only worth it for huge enterprises.",
+  "fact": "Shared UI components and tokens save small teams hours of rework and prevent disjointed user experiences as features grow.",
+  "question": "How do you keep your product UI consistent?",
+  "instagram_caption": "Daily Tech Talk #72: Myth vs Fact\n\nMyth: Design systems are only worth it for huge enterprises. ❌\nFact: Shared UI components and tokens save small teams hours of rework and prevent disjointed user experiences as features grow. ✅\n\nA design system doesn't need to be a massive manual. Starting with standardized buttons, forms, and colors lets your developers build new features without reinventing the wheel every sprint. It keeps the product clean for users and drastically reduces frontend debt.\n\nHow do you keep your product UI consistent? Tell us in the comments 👇\n\n#Zephanto #DailyTechTalk #DesignSystems #UIDesign #UXDesign #FrontendDevelopment #ProductDesign #WebDevelopment #SoftwareEngineering",
+  "linkedin_post": "\"We're too small for a design system. That's for enterprises.\"\n\nWe hear this from early-stage founders and growing teams all the time. But a design system isn't a bloated corporate library with hundreds of documented rules.\n\nAt its core, a design system is simply reusable UI components, consistent spacing, and standard color tokens that your designers and developers both agree on.\n\nWithout one, every new screen requires guesswork. Developers rebuild buttons from scratch, padding varies wildly from page to page, and your app feels like five different teams built it in isolation.\n\nWhen you establish even a lightweight system early:\n- Developers build new screens faster by snapping existing blocks together.\n- You eliminate visual debt before it accumulates.\n- Your users get an intuitive, cohesive experience across every feature.\n\nBuilding reusable components upfront takes slightly more thought today, but it pays dividends every time you ship a new feature tomorrow.\n\nHow do you keep your product UI consistent?\n\n#DesignSystems #UIUX #ProductDevelopment #SoftwareEngineering",
+  "facebook_caption": "Daily Tech Talk #72: Myth vs Fact\n\nMyth: Design systems are only worth it for huge enterprises. ❌\nFact: Shared UI components and tokens save small teams hours of rework and prevent disjointed user experiences as features grow. ✅\n\nYou don't need a massive library to start. Reusable buttons, typography, and forms make building new screens faster while keeping your product polished.\n\nHow do you keep your product UI consistent? 👇\n\n#DesignSystems #UIUX #SoftwareDevelopment #Zephanto",
+  "x_post": "Myth: design systems are only for enterprises.\n\nFact: shared UI components let small teams ship features faster without rebuilding forms, buttons, and layouts from scratch.\n\nHow do you keep your product UI consistent? 👇\n\n#UIUX #Dev",
+  "day": 72,
+  "format": "myth_fact",
+  "date": "2026-12-30",
+  "topic": "Design systems for a consistent product",
+  "image": "images/2026-12-30.jpg",
+  "image_x": "images/2026-12-30-x.jpg",
+  "posted": {},
+  "headline": "Myth vs Fact: Design systems are only worth it for huge enterprises."
+}
