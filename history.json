@@ -752,5 +752,17 @@
       "linkedin"
     ],
     "ok": false
+  },
+  {
+    "date": "2026-12-30",
+    "day": 72,
+    "format": "myth_fact",
+    "headline": "Myth vs Fact: Design systems are only worth it for huge enterprises.",
+    "topic": "Design systems for a consistent product",
+    "posted": [
+      "facebook",
+      "linkedin"
+    ],
+    "ok": false
   }
 ]
